@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects | Lara Adel Bin Jaber</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-name">Lara Adel Bin Jaber</span>
+        <span class="brand-id">768698</span>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link active" href="projects.html">Projects</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1>Projects</h1>
+        <p>
+          This page showcases a web development project completed as part of my IIT subject. This project is based
+          on a practical lab and demonstrates my skills in HTML, CSS, file handling, and database.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container card">
+        <h2>Project: Online Shop Product Catalogue</h2>
+        <p>
+          This project involved developing a simple online product catalogue using a database. The main objective
+          was to display product information, allowing users to interact with the content through searching and
+          navigation features.
+        </p>
+
+        <h3>What I learned</h3>
+        <p>
+          Database integration with PHP, basic SQL queries, and improving usability through search and navigation.
+        </p>
+
+        <figure class="clickable-figure">
+          <img
+            class="clickable"
+            src="img/project-catalogue.jpg"
+            alt="Example output from the project highlighting HTML page structure and basic CSS styling"
+            data-full="img/project-catalogue.jpg"
+          />
+          <figcaption>Click the image to enlarge.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Modal for image enlarge -->
+    <div class="modal" id="imgModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close="true"></div>
+      <div class="modal-content" role="dialog" aria-modal="true" aria-label="Image preview">
+        <button class="modal-close" type="button" data-close="true" aria-label="Close">✕</button>
+        <img id="modalImg" alt="" />
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Lara Adel Bin Jaber</p>
+      <div class="social">
+        <a href="https://www.tiktok.com" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.github.com" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
